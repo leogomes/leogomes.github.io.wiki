@@ -40,12 +40,15 @@ Launch in the background
 ```
 $ node-inspector &
 ```
-Then, [click here](http://127.0.0.1:8080/debug?port=5858) <br />
+
+Then, [click here.](http://127.0.0.1:8080/debug?port=5858) <br />
+
 To kill it later on, run:
 ```
 $ ps -ef | grep 'node-inspector'
 ```
-* Launch your application with
+
+Launch your application with:
 ```
 $ node --debug your/node/program.js
 ```
