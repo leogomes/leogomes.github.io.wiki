@@ -28,8 +28,12 @@ foreman start
 
 To debug: [node-inspector](https://github.com/dannycoates/node-inspector)
 
-* Launch in the background
+Launch in the background
 ```
 > node-inspector &
 ```
-* [Click here](http://127.0.0.1:8080/debug?port=5858)
+[Click here](http://127.0.0.1:8080/debug?port=5858)
+To kill it later on
+```
+ps -ef | grep 'node-inspector'
+```
