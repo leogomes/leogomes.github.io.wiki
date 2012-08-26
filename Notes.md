@@ -30,6 +30,9 @@ Install <code>nodemon</code> to automagically restart node:
 ```
 npm install nodemon -g
 ```
+```
+nodemon app.js [3000]
+```
 
 To debug: [node-inspector](https://github.com/dannycoates/node-inspector)
 
