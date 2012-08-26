@@ -28,7 +28,7 @@ foreman start
 
 To debug: [node-inspector](https://github.com/dannycoates/node-inspector)
 
-* Launch
+* Launch in the background
 ```
 > node-inspector &
 ```
