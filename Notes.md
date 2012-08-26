@@ -23,3 +23,13 @@ heroku config:add NODE_ENV=production
 ```
 foreman start
 ```
+
+### node
+
+To debug: [node-inspector](https://github.com/dannycoates/node-inspector)
+
+* Launch
+```
+> node-inspector &
+```
+* [Go to](http://127.0.0.1:8080/debug?port=5858)
