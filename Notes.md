@@ -26,6 +26,11 @@ foreman start
 
 ### node
 
+Install <code>nodemon</code> to automagically restart node:
+```
+npm install nodemon -g
+```
+
 To debug: [node-inspector](https://github.com/dannycoates/node-inspector)
 
 * Launch in the background
