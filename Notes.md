@@ -24,7 +24,7 @@ heroku config:add NODE_ENV=production
 foreman start
 ```
 
-### node
+### Node.js
 
 Install <code>nodemon</code> to automagically restart node:
 ```
