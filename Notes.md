@@ -36,12 +36,12 @@ nodemon app.js [3000]
 
 To debug: [node-inspector](https://github.com/dannycoates/node-inspector)
 
-* Launch in the background
+Launch in the background
 ```
 $ node-inspector &
 ```
-* [Click here](http://127.0.0.1:8080/debug?port=5858)
-* To kill it later on
+Then, [click here](http://127.0.0.1:8080/debug?port=5858) <br />
+To kill it later on, run:
 ```
 $ ps -ef | grep 'node-inspector'
 ```
