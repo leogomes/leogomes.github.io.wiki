@@ -42,6 +42,12 @@ Fast forward
  1 files changed, 0 insertions(+), 1 deletions(-)
 ```
 
+You can delete it with the -d option to git branch:
+```
+$ git branch -d hotfix
+Deleted branch hotfix (3a0874c).
+```
+
 ### Node.js
 
 Install <code>nodemon</code> to automagically restart node:
