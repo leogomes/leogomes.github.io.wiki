@@ -27,8 +27,19 @@ foreman start
 
 To create a branch and switch to it at the same time, you can run the git checkout command with the -b switch:
 ```
-$ git checkout -b iss53
-Switched to a new branch "iss53"
+$ git checkout -b hotfix
+Switched to a new branch "hotfix"
+```
+
+You can run your tests, make sure the hotfix is what you want, and merge it back into your master branch to deploy to production. You do this with the git merge command:
+
+```
+$ git checkout master
+$ git merge hotfix
+Updating f42c576..3a0874c
+Fast forward
+ README |    1 -
+ 1 files changed, 0 insertions(+), 1 deletions(-)
 ```
 
 ### Node.js
