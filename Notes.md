@@ -48,6 +48,10 @@ $ git branch -d hotfix
 Deleted branch hotfix (3a0874c).
 ```
 
+To rebase changes that were applied to <code>master</code>, after checking out <code>hotfix</hotfix>, you can run:
+```
+$ git merge master
+```
 ### Node.js
 
 Install <code>nodemon</code> to automagically restart node:
