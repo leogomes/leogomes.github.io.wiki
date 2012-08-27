@@ -23,7 +23,7 @@ heroku config:add NODE_ENV=production
 ```
 foreman start
 ```
-### [Git](http://git-scm.com/book/ch3-2.html)
+### Git [(extracted from here])(http://git-scm.com/book/ch3-2.html)
 
 To create a branch and switch to it at the same time, you can run the git checkout command with the -b switch:
 ```
