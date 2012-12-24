@@ -68,6 +68,10 @@ Launch in the background
 ```
 $ node-inspector &
 ```
+To launch it using an alternative port
+```
+$ node-inspector --web-port=44202
+```
 
 Then, [click here.](http://127.0.0.1:8080/debug?port=5858) <br />
 
