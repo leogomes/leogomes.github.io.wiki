@@ -84,3 +84,8 @@ Launch your application with:
 ```
 $ node --debug your/node/program.js
 ```
+To wait for the debugger use:
+```
+$ node --debug-brk your/node/program.js
+```
+
