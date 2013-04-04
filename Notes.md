@@ -61,7 +61,7 @@ $ git config --global color.ui true
 Display log in a colorful way
 ```
 $ git log --oneline --graph --decorate --all
-``` 
+```
 
 
 
