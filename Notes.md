@@ -52,6 +52,18 @@ To rebase changes that were applied to <code>master</code>, after checking out <
 ```
 $ git merge master
 ```
+
+Add color to Git terminal output
+```
+git config --global color.ui true
+```
+
+Display log in a colorful way
+```
+git log --oneline --graph --decorate --all
+``` 
+
+
 ### Node.js
 
 Install <code>nodemon</code> to automagically restart node:
