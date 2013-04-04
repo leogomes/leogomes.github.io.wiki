@@ -55,13 +55,14 @@ $ git merge master
 
 Add color to Git terminal output
 ```
-git config --global color.ui true
+$ git config --global color.ui true
 ```
 
 Display log in a colorful way
 ```
-git log --oneline --graph --decorate --all
+$ git log --oneline --graph --decorate --all
 ``` 
+
 
 
 ### Node.js
