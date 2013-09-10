@@ -63,6 +63,21 @@ Display log in a colorful way
 $ git log --oneline --graph --decorate --all
 ```
 
+Create a remote in a separate directory
+```
+~/project $ git init
+~/project $ git add .
+~/project $ git commit -m "first commit"
+~/project $ cd ~/Dropbox/git
+
+~/Dropbox/git $ git init --bare project.git
+~/Dropbox/git $ cd ~/project
+
+~/project $ git remote add origin ~/Dropbox/git/project.git
+~/project $ git push -u origin master
+```
+([extracted from here](http://stackoverflow.com/questions/1960799/using-git-and-dropbox-together-effectively))
+
 
 
 ### Node.js
