@@ -75,7 +75,10 @@ Create a remote in a separate directory
 
 ~/project $ git remote add origin ~/Dropbox/git/project.git
 ~/project $ git push -u origin master
+
+From there, you can just clone ~/Dropbox/git/project.git
 ```
+
 ([extracted from here](http://stackoverflow.com/questions/1960799/using-git-and-dropbox-together-effectively))
 
 
