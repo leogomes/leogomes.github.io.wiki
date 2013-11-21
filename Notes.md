@@ -90,7 +90,8 @@ The last 10 patches from head in a single patch file:
 ```
 git format-patch -10 HEAD --stdout > 0001-last-10-commits.patch
 ```
-
+How to merge several commits into a single one (squash!)
+http://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/
 
 
 
