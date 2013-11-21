@@ -84,9 +84,10 @@ From there, you can just clone ~/Dropbox/git/project.git
 For generating the patches from the topmost commits from a specific sha1 hash:
 ```
 git format-patch -<n> <SHA1>
+```
 
 The last 10 patches from head in a single patch file:
-
+```
 git format-patch -10 HEAD --stdout > 0001-last-10-commits.patch
 ```
 
