@@ -5,3 +5,5 @@
 * Install Microsoft Visual Studio C++ 2010 express
 * Make sure that jvm.dll is in your path: https://github.com/joeferner/node-java/issues/33
 * npm install java@0.2.9
+
+Created branch `christmas` to store latest modification.
