@@ -1,0 +1,4 @@
+## Installing node java
+
+* npm install java@0.2.9
+* install python 2.7
