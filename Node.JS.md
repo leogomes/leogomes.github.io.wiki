@@ -7,3 +7,8 @@
 * npm install java@0.2.9
 
 Created branch `christmas` to store latest modification.
+
+### Running nodejs-cryptic
+
+* Make sure that all dependencies are installed by running ``npm install``
+* Then, run ``node index.js 8800``
