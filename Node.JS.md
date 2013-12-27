@@ -11,4 +11,4 @@ Created branch `christmas` to store latest modification.
 ### Running nodejs-cryptic
 
 * Make sure that all dependencies are installed by running ``npm install``
-* Then, run ``node index.js 8800``
+* Then, run ``node index.js 8000``
