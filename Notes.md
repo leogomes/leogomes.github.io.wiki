@@ -93,6 +93,14 @@ git format-patch -10 HEAD --stdout > 0001-last-10-commits.patch
 How to merge several commits into a single one (squash!)
 http://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/
 
+This command will cause git to untrack your directory and all files under it without actually deleting them:
+```
+git rm -r --cached <your directory>
+```
+The -r option causes the removal of all files under your directory.
+
+The --cached option causes the files to only be removed from git's index, not your working copy. By default git rm <file> would delete <file>.
+
 
 
 ### Node.js
