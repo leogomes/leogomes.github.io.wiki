@@ -101,6 +101,12 @@ The -r option causes the removal of all files under your directory.
 
 The --cached option causes the files to only be removed from git's index, not your working copy. By default git rm <file> would delete <file>.
 
+Git LOL
+```
+$ git config --global --add alias.lol "log --graph --decorate --pretty=oneline --abbrev-commit --all"
+$ git lol
+```
+
 
 
 ### Node.js
