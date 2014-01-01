@@ -25,6 +25,11 @@ foreman start
 ```
 ### Git ([extracted from here](http://git-scm.com/book/ch3-2.html))
 
+Dealing with line endings:
+```
+https://help.github.com/articles/dealing-with-line-endings
+```
+
 To create a branch and switch to it at the same time, you can run the git checkout command with the -b switch:
 ```
 $ git checkout -b hotfix
