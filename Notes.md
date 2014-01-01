@@ -27,8 +27,9 @@ foreman start
 
 Dealing with line endings:
 ```
-https://help.github.com/articles/dealing-with-line-endings
+git config --global core.autocrlf input
 ```
+[https://help.github.com/articles/dealing-with-line-endings](https://help.github.com/articles/dealing-with-line-endings)
 
 To create a branch and switch to it at the same time, you can run the git checkout command with the -b switch:
 ```
