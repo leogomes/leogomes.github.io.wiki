@@ -1,4 +1,3 @@
-```
 #!/bin/bash 
 alias netstat-count=CountSockets
 alias netstat-total=TotalSockets
@@ -9,11 +8,10 @@ function CountSockets() {
 }
 
 function TotalSockets() {
-	netcount
-	echo "Total: " | netstat-total| awk '{ sum+=$1 } END {print sum}'
+	netstat-count
+	echo "Total: " | netstat-count | awk '{ sum+=$1 } END {print sum}'
 }
 
 function NetStatMon() {
 	while true; do netstat-total; sleep $1; done
 }
-```
