@@ -1,5 +1,5 @@
-#!/bin/bash 
 ```
+#!/bin/bash 
 alias netcount=CountSockets
 alias nettotal=TotalSockets
 alias netstat-mon=NetStatMon
