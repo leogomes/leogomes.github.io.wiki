@@ -1,3 +1,4 @@
+```
 #!/bin/bash 
 alias netstat-count=CountSockets
 alias netstat-total=TotalSockets
@@ -15,3 +16,4 @@ function TotalSockets() {
 function NetStatMon() {
 	while true; do netstat-total; sleep $1; done
 }
+```
