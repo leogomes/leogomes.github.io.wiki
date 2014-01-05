@@ -16,8 +16,6 @@ $ git remote add upstream git://github.com/octocat/Spoon-Knife.git
 $ git fetch upstream
 ```
 
-Use gitk for UI.
-
 Fluxo pra pull requests:
 
 - Não faça nada no master!
