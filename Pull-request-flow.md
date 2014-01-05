@@ -22,8 +22,10 @@ Fluxo pra pull requests:
 - Crie um topic branch
 - Comite no topic branch
 - Sync master:
-	git fetch upstream
-    git rebase upstream/master
+```
+  git fetch upstream
+  git rebase upstream/master
+```
 - Rebase o topic branch
     git checkout topic_branch
     git rebase master
