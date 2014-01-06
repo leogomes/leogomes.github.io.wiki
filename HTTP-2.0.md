@@ -2,3 +2,4 @@
 * http://www.infoq.com/presentations/SPDY
 * http://www.stackoverflow.com/questions/10362171/is-spdy-any-different-than-http-multiplexing-over-keep-alive-connections/
 * http://stackoverflow.com/questions/13736620/spdy-client-and-server-in-java-using-netty
+* http://stackoverflow.com/questions/16436311/talking-to-spdy-server-with-netty-client
