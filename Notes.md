@@ -113,6 +113,11 @@ $ git config --global --add alias.lol "log --graph --decorate --pretty=oneline -
 $ git lol
 ```
 
+Removing things
+```
+$ git reset --hard # removes staged and working directory changes
+$ git clean -f -d # remove untracked files
+```
 
 
 ### Node.js
