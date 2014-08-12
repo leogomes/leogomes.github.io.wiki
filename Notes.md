@@ -163,3 +163,11 @@ http://java.decompiler.free.fr/?q=jdgui
 ### Cygwin
 
 https://github.com/cfg/apt-cyg
+
+### Shell
+
+How to know which linux version and architecure (64vs32bits) when in SSH:
+```
+$ uname -a
+Linux ncerndobedev25 2.6.32.23-0.3-default #1 SMP 2010-10-07 14:57:45 +0200 x86_64 x86_64 x86_64 GNU/Linux
+```
