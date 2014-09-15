@@ -171,3 +171,8 @@ How to know which linux version and architecure (64vs32bits) when in SSH:
 $ uname -a
 Linux machinename 2.6.32.23-0.3-default #1 SMP 2010-10-07 14:57:45 +0200 x86_64 x86_64 x86_64 GNU/Linux
 ```
+
+Run in background and redirect output to file
+```
+$ some_cmd > some_file 2>&1 &
+```
