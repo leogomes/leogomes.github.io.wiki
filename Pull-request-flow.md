@@ -30,3 +30,24 @@ Fluxo pra pull requests:
     git checkout topic_branch
     git rebase master
 - Crie a pull request.
+
+Merging into several branches:
+
+```
+$ git checkout releases/1.6
+$ git merge myTopicBranch
+$ git push
+```
+
+Cherry-picking:
+
+```
+I would also recommend to use the '-n' flag to forbid git to commit anything so it is easier to revert back the changes.
+ 
+$ git cherry-pick -n fea4dbf
+or if you want to use the topic branch you created to fix the PTR:
+$ git cherry-pick -n code_review_office_profile 
+(this last command says "Apply the tip commit of the mentioned branch" which is the same as in the previous command (check on the git lol capture at the begining of this post)
+ 
+The drawback of this command is that it is not usable in a pull-request procedure.
+```
