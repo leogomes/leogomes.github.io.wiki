@@ -119,6 +119,9 @@ $ git reset --hard # removes staged and working directory changes
 $ git clean -f -d # remove untracked files
 ```
 
+Squeezing commits
+http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+
 
 ### Node.js
 
