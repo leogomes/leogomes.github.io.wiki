@@ -41,6 +41,21 @@ $ git merge myTopicBranch
 $ git push
 ```
 
+#### Merge conflicts
+
+ ```
+$ git config --add --global merge.tool kdiff3
+$ git config --add --global mergetool.kdiff3.path 'd:programs/KDiff3/kdiff3.exe' 
+ ```
+
+(this is relevant only if you work under windows, the first line is enough under linux)
+
+If this config part is done, and the merge operation failed, simply start the merging session:
+
+```
+$git mergetool
+```
+
 #### Cherry-picking:
 
 ```
