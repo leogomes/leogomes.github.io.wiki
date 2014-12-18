@@ -18,7 +18,7 @@ $ git remote add upstream git://github.com/octocat/Spoon-Knife.git
 $ git fetch upstream
 ```
 
-Fluxo pra pull requests:
+#### Fluxo pra pull requests:
 
 - Não faça nada no master!
 - Crie um topic branch
@@ -33,7 +33,7 @@ Fluxo pra pull requests:
     git rebase master
 - Crie a pull request.
 
-Merging into several branches:
+#### Merging into several branches:
 
 ```
 $ git checkout releases/1.6
@@ -41,7 +41,7 @@ $ git merge myTopicBranch
 $ git push
 ```
 
-Cherry-picking:
+#### Cherry-picking:
 
 ```
 I would also recommend to use the '-n' flag to forbid git to commit anything so it is easier to revert back the changes.
@@ -100,7 +100,7 @@ Display log in a colorful way
 $ git log --oneline --graph --decorate --all
 ```
 
-Create a remote in a separate directory
+#### Create a remote in a separate directory
 ```
 ~/project $ git init
 ~/project $ git add .
@@ -118,6 +118,7 @@ From there, you can just clone ~/Dropbox/git/project.git
 
 ([extracted from here](http://stackoverflow.com/questions/1960799/using-git-and-dropbox-together-effectively))
 
+#### Patches
 For generating the patches from the topmost commits from a specific sha1 hash:
 ```
 git format-patch -<n> <SHA1>
@@ -127,9 +128,20 @@ The last 10 patches from head in a single patch file:
 ```
 git format-patch -10 HEAD --stdout > 0001-last-10-commits.patch
 ```
+
+#### Squeezing
 How to merge several commits into a single one (squash!)
 http://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/
 
+http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+
+#### Git LOL
+```
+$ git config --global --add alias.lol "log --graph --decorate --pretty=oneline --abbrev-commit --all"
+$ git lol
+```
+
+#### Removing things
 This command will cause git to untrack your directory and all files under it without actually deleting them:
 ```
 git rm -r --cached <your directory>
@@ -138,17 +150,10 @@ The -r option causes the removal of all files under your directory.
 
 The --cached option causes the files to only be removed from git's index, not your working copy. By default git rm <file> would delete <file>.
 
-Git LOL
-```
-$ git config --global --add alias.lol "log --graph --decorate --pretty=oneline --abbrev-commit --all"
-$ git lol
-```
-
 Removing things
 ```
 $ git reset --hard # removes staged and working directory changes
 $ git clean -f -d # remove untracked files
 ```
 
-Squeezing commits
-http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+
