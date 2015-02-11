@@ -115,6 +115,11 @@ Display log in a colorful way
 $ git log --oneline --graph --decorate --all
 ```
 
+Avoid merge commits while showing log history
+```
+$ git lol --no-merges
+```
+
 #### Create a remote in a separate directory
 ```
 ~/project $ git init
@@ -170,5 +175,4 @@ Removing things
 $ git reset --hard # removes staged and working directory changes
 $ git clean -f -d # remove untracked files
 ```
-
 
