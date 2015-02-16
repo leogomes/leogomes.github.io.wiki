@@ -7,3 +7,7 @@
 ##Comments
 
 * https://disqus.com/home/
+
+## Nice blog post
+
+* http://joshualande.com/jekyll-github-pages-poole/
