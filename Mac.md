@@ -3,11 +3,6 @@
 http://www.jayway.com/2014/01/15/how-to-switch-jdk-version-on-mac-os-x-maverick/
 
 ```
-# --------------------------
-# Dynamically set the JDK
-# http://www.jayway.com/2014/01/15/how-to-switch-jdk-version-on-mac-os-x-maverick/
-# --------------------------
-
 function setjdk() {
   if [ $# -ne 0 ]; then
     removeFromPath '/System/Library/Frameworks/JavaVM.framework/Home/bin'
