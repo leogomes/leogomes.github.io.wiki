@@ -1,6 +1,27 @@
-### Set Java 7 as default JVM on Mac 
+### Dynamically set the JDK
 
-http://www.monkehworks.com/set-java-7-as-default-jvm-on-mac-osx-mountain-lion
+http://www.jayway.com/2014/01/15/how-to-switch-jdk-version-on-mac-os-x-maverick/
+
+```
+# --------------------------
+# Dynamically set the JDK
+# http://www.jayway.com/2014/01/15/how-to-switch-jdk-version-on-mac-os-x-maverick/
+# --------------------------
+
+function setjdk() {
+  if [ $# -ne 0 ]; then
+    removeFromPath '/System/Library/Frameworks/JavaVM.framework/Home/bin'
+    if [ -n "${JAVA_HOME+x}" ]; then
+      removeFromPath $JAVA_HOME
+    fi
+    export JAVA_HOME=`/usr/libexec/java_home -v $@`
+    export PATH=$JAVA_HOME/bin:$PATH
+  fi
+}
+function removeFromPath() {
+  export PATH=$(echo $PATH | sed -E -e "s;:$1;;" -e "s;$1:?;;")
+}
+```
 
 ### Change hostname in prompt
 
@@ -13,4 +34,3 @@ Temporarily
 ```
 sudo hostname YourHostName
 ```
-
