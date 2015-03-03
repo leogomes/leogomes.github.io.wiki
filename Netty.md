@@ -1,5 +1,8 @@
 ## Misc
-http://stackoverflow.com/questions/6697709/are-java-directbytebuffer-wrappers-garbage-collected
+* http://stackoverflow.com/questions/6697709/are-java-directbytebuffer-wrappers-garbage-collected
+
+***
+
 
 [Useful tips from nmaurer](normanmaurer.me/presentations/2014-facebook-eng-netty)
 
