@@ -11,3 +11,6 @@ This will create a folder with the source code of your application. After making
     git push
 
 When you push changes the OpenShift server will report back its status on deploying your code. The server will run any of your configured deploy hooks and then restart the application.
+
+----
+http://www.tearsofaunicorn.com/articles/2013/11/24/deploying-dropwizard-to-openshift.html
