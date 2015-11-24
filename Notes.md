@@ -80,3 +80,8 @@ Run in background and redirect output to file
 ```
 $ some_cmd > some_file 2>&1 &
 ```
+
+Grep zip files
+```
+for file in *.zip; do unzip -c "$file" | grep "ORA-1680"; done
+```
