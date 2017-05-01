@@ -29,3 +29,11 @@ Temporarily
 ```
 sudo hostname YourHostName
 ```
+
+### Show keystrokes during presentation
+
+https://github.com/sdeken/keycastr
+
+### Keep focus
+
+http://selfcontrolapp.com/
