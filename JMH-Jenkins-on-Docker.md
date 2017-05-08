@@ -15,3 +15,4 @@ Build JMH Jenkins plugin: https://github.com/blackboard/jmh-jenkins
 $ mvn clean install -DskipTests
 ```
 Install the plugin that will be generated under ``target/jmhbenchmark.hpi``
+Go to "Manage Jenkins" -> Plugin Manager -> Advanced -> Upload the .hpi file
