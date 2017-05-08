@@ -1,3 +1,5 @@
+http://www.asktomash.com/create-jenkins-docker-container-and-run-first-maven-job-in-less-than-10-minutes/
+
 Install docker and kitematic
 ```
 
