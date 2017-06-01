@@ -9,3 +9,4 @@
     brew install maven
     brew install mosh
     brew cask install intellij-idea-ce
+    brew install git
