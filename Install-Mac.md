@@ -10,3 +10,10 @@
     brew install mosh
     brew cask install intellij-idea-ce
     brew install git
+    brew install docker
+    
+    # post installation
+    # https://docs.docker.com/docker-for-mac/install/#download-docker-for-mac
+    # install magnet via App Store
+    # install microsoft remote desktop via App Store
+    
