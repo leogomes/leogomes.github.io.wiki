@@ -1,0 +1,11 @@
+    #!/bin/bash
+
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+    brew cask install java
+    brew cask install eclipse-java
+    brew cask install iterm2
+    brew cask install google-chrome
+    brew install maven
+    brew install mosh
+    brew cask install intellij-idea-ce
