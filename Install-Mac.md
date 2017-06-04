@@ -12,6 +12,12 @@
     brew install git
     brew install docker
     brew cask install selfcontrol
+    brew cask install flux
+
+    # optional
+    brew install grafana
+    brew install prometheus
+    brew install go
     
     # post installation
     # https://docs.docker.com/docker-for-mac/install/#download-docker-for-mac
