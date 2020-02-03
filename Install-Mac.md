@@ -26,4 +26,6 @@
     # https://docs.docker.com/docker-for-mac/install/#download-docker-for-mac
     # install magnet via App Store
     # install microsoft remote desktop via App Store
+
+    # https://gist.github.com/kevin-smets/8568070
     
