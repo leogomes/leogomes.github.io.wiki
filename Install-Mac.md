@@ -27,5 +27,5 @@
     # install magnet via App Store
     # install microsoft remote desktop via App Store
 
-    # https://gist.github.com/kevin-smets/8568070
+    # Install iTerm solarized theme: https://gist.github.com/kevin-smets/8568070
     
